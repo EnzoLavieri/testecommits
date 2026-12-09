@@ -48,6 +48,9 @@ colocar pçs no quadro novo
 ->>> a comprar
 Corrente
 
+->>> ajuste 
+cable manegement, ta meia bomba
+
 
 [✓] Sair andando 
 
